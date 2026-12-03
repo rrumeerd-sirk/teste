@@ -1,0 +1,318 @@
+{
+ "bundle": "ch2",
+ "dataPath": "data.win",
+ "files": [
+  {
+   "path": "AUDIO_INTRONOISE.ogg",
+   "size": 259154,
+   "hash": "f2d74872892dc877"
+  },
+  {
+   "path": "audiogroup1.dat",
+   "size": 7048232,
+   "hash": "0bfb584fe1335271",
+   "gzip": true,
+   "parts": [
+    {
+     "url": "/game/ch2-packed/audiogroup1.dat.0bfb584fe1335271.0.gz.bin",
+     "size": 4577265
+    }
+   ]
+  },
+  {
+   "path": "data.win",
+   "size": 66984182,
+   "hash": "1f468135bc44b4bf",
+   "gzip": true,
+   "parts": [
+    {
+     "url": "/game/ch2-packed/data.win.1f468135bc44b4bf.0.gz.bin",
+     "size": 20971520
+    },
+    {
+     "url": "/game/ch2-packed/data.win.1f468135bc44b4bf.1.gz.bin",
+     "size": 20971520
+    },
+    {
+     "url": "/game/ch2-packed/data.win.1f468135bc44b4bf.2.gz.bin",
+     "size": 3913741
+    }
+   ]
+  },
+  {
+   "path": "mus/AUDIO_DARKNESS.ogg",
+   "size": 709036,
+   "hash": "3dee16ad5a48f27f"
+  },
+  {
+   "path": "mus/AUDIO_DEFEAT.ogg",
+   "size": 361145,
+   "hash": "461dbaad879813d3"
+  },
+  {
+   "path": "mus/GALLERY.ogg",
+   "size": 418561,
+   "hash": "87510abe4410f1ff"
+  },
+  {
+   "path": "mus/acid_tunnel.ogg",
+   "size": 1080250,
+   "hash": "e53cfe39fc0c4209"
+  },
+  {
+   "path": "mus/battle.ogg",
+   "size": 1835051,
+   "hash": "46e6b8c58478fe39"
+  },
+  {
+   "path": "mus/berdly_battle_heartbeat_true.ogg",
+   "size": 180749,
+   "hash": "a1d4115f2ee705c0"
+  },
+  {
+   "path": "mus/berdly_chase.ogg",
+   "size": 913570,
+   "hash": "0506e78dcf5592c1"
+  },
+  {
+   "path": "mus/berdly_theme.ogg",
+   "size": 822325,
+   "hash": "718895045252b1a2"
+  },
+  {
+   "path": "mus/boxing_boss.ogg",
+   "size": 1447802,
+   "hash": "217db81a2ca653c8"
+  },
+  {
+   "path": "mus/cyber_battle_end.ogg",
+   "size": 198362,
+   "hash": "70d29ca38c7409a5"
+  },
+  {
+   "path": "mus/d.ogg",
+   "size": 71666,
+   "hash": "b0d64c5fefffec6f"
+  },
+  {
+   "path": "mus/gameover_short.ogg",
+   "size": 97567,
+   "hash": "e0aa6396f272b8b9"
+  },
+  {
+   "path": "mus/giant_queen_appears.ogg",
+   "size": 1826658,
+   "hash": "8c620cd85b69028a"
+  },
+  {
+   "path": "mus/gigaqueen_pre.ogg",
+   "size": 137652,
+   "hash": "a5a913478b4d9c79"
+  },
+  {
+   "path": "mus/mansion.ogg",
+   "size": 1580329,
+   "hash": "85af3031bbe5b7bb"
+  },
+  {
+   "path": "mus/music_guys.ogg",
+   "size": 68063,
+   "hash": "8a78108857fb168d"
+  },
+  {
+   "path": "mus/music_guys_intro.ogg",
+   "size": 75018,
+   "hash": "9b40dfbc757191bb"
+  },
+  {
+   "path": "mus/queen.ogg",
+   "size": 685601,
+   "hash": "019f07edde1e7918"
+  },
+  {
+   "path": "mus/queen_boss.ogg",
+   "size": 979888,
+   "hash": "f109a942b94573ee"
+  },
+  {
+   "path": "mus/rouxls_battle.ogg",
+   "size": 718995,
+   "hash": "bd2a10322d046bab"
+  },
+  {
+   "path": "mus/ruruskaado.ogg",
+   "size": 470380,
+   "hash": "21b87f2845c92a05"
+  },
+  {
+   "path": "mus/shinkansen.ogg",
+   "size": 95656,
+   "hash": "74702d99612cf2d2"
+  },
+  {
+   "path": "mus/spamton_battle.ogg",
+   "size": 800168,
+   "hash": "3721e0ac9fa3e75b"
+  },
+  {
+   "path": "mus/spamton_laugh_noise.ogg",
+   "size": 29060,
+   "hash": "b39a0bbff9a81a06"
+  },
+  {
+   "path": "mus/spamton_meeting.ogg",
+   "size": 332727,
+   "hash": "76bc971c59ceb898"
+  },
+  {
+   "path": "mus/spamton_meeting_intro.ogg",
+   "size": 17409,
+   "hash": "ce5f8273e37ce0f0"
+  },
+  {
+   "path": "mus/spamton_neo_after.ogg",
+   "size": 317763,
+   "hash": "46fc3c52419ddafb"
+  },
+  {
+   "path": "mus/spamton_neo_meeting.ogg",
+   "size": 364174,
+   "hash": "3be3320cf880ee9b"
+  },
+  {
+   "path": "mus/spamton_neo_mix_ex_wip.ogg",
+   "size": 2003139,
+   "hash": "741181da6fd39185"
+  },
+  {
+   "path": "mus/wind_highplace.ogg",
+   "size": 116241,
+   "hash": "0b078a0a07c5b917"
+  },
+  {
+   "path": "snd_bigcar_yelp.ogg",
+   "size": 7778,
+   "hash": "c1137e9a27773436"
+  },
+  {
+   "path": "snd_closet_fall.ogg",
+   "size": 119120,
+   "hash": "82370dcf1c686420"
+  },
+  {
+   "path": "snd_closet_impact.ogg",
+   "size": 80298,
+   "hash": "3fd1b13fdbd11ce0"
+  },
+  {
+   "path": "snd_dtrans_drone.ogg",
+   "size": 192776,
+   "hash": "b9bc54a8fde24d4e"
+  },
+  {
+   "path": "snd_dtrans_flip.ogg",
+   "size": 38277,
+   "hash": "899d4ec459cbd881"
+  },
+  {
+   "path": "snd_dtrans_heavypassing.ogg",
+   "size": 27935,
+   "hash": "1de68642e473b4af"
+  },
+  {
+   "path": "snd_dtrans_lw.ogg",
+   "size": 82329,
+   "hash": "1fe870ae818d1ae0"
+  },
+  {
+   "path": "snd_dtrans_square.ogg",
+   "size": 27509,
+   "hash": "7733d4a6efcd3cf1"
+  },
+  {
+   "path": "snd_dtrans_twinkle.ogg",
+   "size": 53497,
+   "hash": "f27d99c86a94ce4f"
+  },
+  {
+   "path": "snd_fountain_make.ogg",
+   "size": 86934,
+   "hash": "301f7b2a89b0760b"
+  },
+  {
+   "path": "snd_fountain_target.ogg",
+   "size": 4619,
+   "hash": "ef716c42c972e556"
+  },
+  {
+   "path": "snd_ghostappear.ogg",
+   "size": 18349,
+   "hash": "2144a5a89c1ea689"
+  },
+  {
+   "path": "snd_great_shine.ogg",
+   "size": 20854,
+   "hash": "3cb0bd2782d3d6b3"
+  },
+  {
+   "path": "snd_him_quick.ogg",
+   "size": 35156,
+   "hash": "b1d07da3ea3f5e49"
+  },
+  {
+   "path": "snd_hitcar.ogg",
+   "size": 10331,
+   "hash": "511e25f67fdb912b"
+  },
+  {
+   "path": "snd_hitcar_little.ogg",
+   "size": 8540,
+   "hash": "3263db8f9858261f"
+  },
+  {
+   "path": "snd_icespell.ogg",
+   "size": 35258,
+   "hash": "fc9e741277c0ff97"
+  },
+  {
+   "path": "snd_paper_rumble.ogg",
+   "size": 31366,
+   "hash": "547462ef3ea62cfa"
+  },
+  {
+   "path": "snd_paper_surf.ogg",
+   "size": 31533,
+   "hash": "8066b21e59328e62"
+  },
+  {
+   "path": "snd_revival.ogg",
+   "size": 45846,
+   "hash": "ce02b42c1c6140f6"
+  },
+  {
+   "path": "snd_rurus_appear.ogg",
+   "size": 61668,
+   "hash": "677580359b80e2b3"
+  },
+  {
+   "path": "snd_smallcar_yelp.ogg",
+   "size": 6008,
+   "hash": "9e4378d717313dc1"
+  },
+  {
+   "path": "snd_snowgrave.ogg",
+   "size": 44747,
+   "hash": "a7b0240b88cbfdb1"
+  },
+  {
+   "path": "snd_spell_pacify.ogg",
+   "size": 18420,
+   "hash": "86cf0009fe669557"
+  },
+  {
+   "path": "snd_usefountain.ogg",
+   "size": 112368,
+   "hash": "e49ecf54f9536813"
+  }
+ ]
+}
