@@ -18,8 +18,11 @@
           // Reload once SW is active to ensure headers are present for WASM
           if (!navigator.serviceWorker.controller) {
             navigator.serviceWorker.addEventListener('controllerchange', () => {
+              console.log('SW controller changed, reloading...');
               window.location.reload();
             });
+          } else {
+            console.log('SW already controlling page');
           }
         })
         .catch(err => console.log('SW registration failed:', err));
