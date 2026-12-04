@@ -14,7 +14,7 @@
    "gzip": true,
    "parts": [
     {
-     "url": "/game/ch2-packed/audiogroup1.dat.0bfb584fe1335271.0.gz.bin",
+     "url": "/teste/game/ch2-packed/audiogroup1.dat.0bfb584fe1335271.0.gz.bin",
      "size": 4577265
     }
    ]
@@ -26,15 +26,15 @@
    "gzip": true,
    "parts": [
     {
-     "url": "/game/ch2-packed/data.win.1f468135bc44b4bf.0.gz.bin",
+     "url": "/teste/game/ch2-packed/data.win.1f468135bc44b4bf.0.gz.bin",
      "size": 20971520
     },
     {
-     "url": "/game/ch2-packed/data.win.1f468135bc44b4bf.1.gz.bin",
+     "url": "/teste/game/ch2-packed/data.win.1f468135bc44b4bf.1.gz.bin",
      "size": 20971520
     },
     {
-     "url": "/game/ch2-packed/data.win.1f468135bc44b4bf.2.gz.bin",
+     "url": "/teste/game/ch2-packed/data.win.1f468135bc44b4bf.2.gz.bin",
      "size": 3913741
     }
    ]
