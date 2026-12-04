@@ -10,22 +10,39 @@
 <style>html,body{background:#000;height:100%;margin:0;overflow:hidden}#root{justify-content:center;align-items:center;display:flex;position:fixed;inset:0}#stage{width:640px;height:480px;position:relative}#game,#ui,.game-canvas{width:100%;height:100%;image-rendering:pixelated;image-rendering:crisp-edges;position:absolute;inset:0}#ui{z-index:2}#game{z-index:1}#hud{z-index:3;pointer-events:none;letter-spacing:.08em;color:#cfcfcf;text-align:right;opacity:.55;white-space:pre;text-shadow:0 0 3px #000,0 0 2px #000;font:11px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;position:fixed;top:6px;right:8px}#hud:empty{display:none}#fatal{z-index:9;color:#fff;text-align:center;white-space:pre-wrap;background:#000;justify-content:center;align-items:center;padding:24px;font:16px/1.6 ui-monospace,monospace;display:flex;position:fixed;inset:0}#fatal[hidden]{display:none}body.has-touch{touch-action:none;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}body.has-touch #root{padding-top:max(62px, calc(env(safe-area-inset-top) + 58px));align-items:flex-start}@media (orientation:landscape){body.has-touch #root{align-items:center;padding-top:0}}#touch{pointer-events:none;z-index:5;position:fixed;inset:0}#touch .t-pad,#touch .t-btn,#touch .t-pause{pointer-events:auto;touch-action:none;-webkit-tap-highlight-color:transparent}.t-pad{left:max(18px, env(safe-area-inset-left));bottom:max(22px, env(safe-area-inset-bottom));aspect-ratio:1;background:#ffffff0f;border:2px solid #ffffff47;border-radius:50%;width:min(42vw,170px);position:absolute}.t-cross{background:linear-gradient(#ffffff2e,#ffffff2e) 50% 0/34% 100% no-repeat,linear-gradient(#ffffff2e,#ffffff2e) 0/100% 34% no-repeat;border-radius:10%;position:absolute;inset:14%}.t-pad[data-dir~=up]{box-shadow:inset 0 18px 18px -12px #ffff008c}.t-pad[data-dir~=down]{box-shadow:inset 0 -18px 18px -12px #ffff008c}.t-pad[data-dir~=left]{box-shadow:inset 18px 0 18px -12px #ffff008c}.t-pad[data-dir~=right]{box-shadow:inset -18px 0 18px -12px #ffff008c}.t-btns{right:max(16px, env(safe-area-inset-right));bottom:max(22px, env(safe-area-inset-bottom));aspect-ratio:1;width:min(44vw,190px);position:absolute}.t-btn{aspect-ratio:1;color:#ffffffbf;background:#ffffff12;border:2px solid #ffffff4d;border-radius:50%;width:38%;padding:0;font:700 22px/1 ui-monospace,Menlo,monospace;position:absolute}.t-btn.on{color:#000;background:#ffff0059}.t-z{top:18%;right:0}.t-x{bottom:0;left:22%}.t-c{width:30%;font-size:16px;top:0;left:0}.t-pause{top:max(10px, env(safe-area-inset-top));right:max(10px, env(safe-area-inset-right));color:#fffc;background:#0006;border:2px solid #ffffff4d;border-radius:10px;width:44px;height:44px;font:700 16px ui-monospace,monospace;position:absolute}body.has-touch #hud{top:max(12px, env(safe-area-inset-top));left:max(12px, env(safe-area-inset-left));text-align:left;white-space:normal;max-width:60vw;bottom:auto;right:auto;transform:none}@media (orientation:landscape){body.has-touch #hud{white-space:pre}}</style>
   <script type="module" crossorigin src="/teste/assets/index-0TiSySFt.js"></script>
   <script>
-    // Register Service Worker for COOP/COEP headers
+    // Register Service Worker for COOP/COEP headers - MUST be before game loads
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('/teste/sw.js', { scope: '/teste/' })
+      const swUrl = '/teste/sw.js';
+      const scope = '/teste/';
+      
+      navigator.serviceWorker.register(swUrl, { scope })
         .then(reg => {
           console.log('SW registered:', reg.scope);
-          // Reload once SW is active to ensure headers are present for WASM
-          if (!navigator.serviceWorker.controller) {
-            navigator.serviceWorker.addEventListener('controllerchange', () => {
-              console.log('SW controller changed, reloading...');
+          
+          // Check if SW is already controlling (on reload)
+          if (navigator.serviceWorker.controller) {
+            console.log('SW already controlling page - headers should be present');
+            return;
+          }
+          
+          // First load: wait for SW to activate and reload
+          let reloaded = false;
+          const onControllerChange = () => {
+            if (!reloaded) {
+              reloaded = true;
+              console.log('SW controller changed, reloading for COOP/COEP...');
               window.location.reload();
-            });
-          } else {
-            console.log('SW already controlling page');
+            }
+          };
+          
+          navigator.serviceWorker.addEventListener('controllerchange', onControllerChange);
+          
+          // Also handle case where SW becomes active immediately
+          if (reg.active && !navigator.serviceWorker.controller) {
+            // SW is active but not controlling - wait for controllerchange
           }
         })
-        .catch(err => console.log('SW registration failed:', err));
+        .catch(err => console.error('SW registration failed:', err));
     }
   </script>
 </head>
