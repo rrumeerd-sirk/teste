@@ -1,0 +1,1141 @@
+{
+ "chapter": 4,
+ "weapons": [
+  {
+   "id": 1,
+   "name": "Wood Blade",
+   "desc": "A wooden practice blade with a carbon- reinforced core.",
+   "at": 0,
+   "df": 0,
+   "mag": 0,
+   "ability": "",
+   "who": [
+    1
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Mane Ax",
+   "desc": "Beginner's ax forged from the mane of a dragon whelp.",
+   "at": 0,
+   "df": 0,
+   "mag": 0,
+   "ability": "",
+   "who": []
+  },
+  {
+   "id": 3,
+   "name": "Red Scarf",
+   "desc": "A basic scarf made of lightly magical fiber.",
+   "at": 0,
+   "df": 0,
+   "mag": 0,
+   "ability": "",
+   "who": [
+    3
+   ]
+  },
+  {
+   "id": 4,
+   "name": "EverybodyWeapon",
+   "desc": "It felt right for everyone.",
+   "at": 12,
+   "df": 6,
+   "mag": 8,
+   "ability": "",
+   "who": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Spookysword",
+   "desc": "A black-and-orange sword with a bat hilt.",
+   "at": 2,
+   "df": 0,
+   "mag": 0,
+   "ability": "Spookiness UP",
+   "who": [
+    1
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Brave Ax",
+   "desc": "A glossy ax from a block warrior. Suitable for heroes.",
+   "at": 2,
+   "df": 0,
+   "mag": 0,
+   "ability": "Guts Up",
+   "who": [
+    2
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Devilsknife",
+   "desc": "Skull-emblazoned scythe-ax. Reduces Rudebuster's cost by 10",
+   "at": 5,
+   "df": 0,
+   "mag": 4,
+   "ability": "Buster TP DOWN",
+   "who": [
+    2
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Trefoil",
+   "desc": "Mossy rapier with a clover emblem. Increases $ found by 5%.",
+   "at": 4,
+   "df": 0,
+   "mag": 0,
+   "ability": "Money Earned UP",
+   "who": [
+    1
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Ragger",
+   "desc": "A rugged scarf that cuts enemies like a dagger.",
+   "at": 2,
+   "df": 0,
+   "mag": 0,
+   "ability": "",
+   "who": [
+    3
+   ]
+  },
+  {
+   "id": 10,
+   "name": "DaintyScarf",
+   "desc": "Delicate scarf that increases healing power but has no attack.",
+   "at": 0,
+   "df": 0,
+   "mag": 2,
+   "ability": "Fluffiness UP",
+   "who": [
+    3
+   ]
+  },
+  {
+   "id": 11,
+   "name": "TwistedSwd",
+   "desc": "A strange blade",
+   "at": 16,
+   "df": 0,
+   "mag": 0,
+   "ability": "Trance",
+   "who": [
+    1
+   ]
+  },
+  {
+   "id": 12,
+   "name": "SnowRing",
+   "desc": "A ring with the emblem of the snowflake",
+   "at": 0,
+   "df": 0,
+   "mag": 0,
+   "ability": "",
+   "who": [
+    4
+   ]
+  },
+  {
+   "id": 13,
+   "name": "ThornRing",
+   "desc": "Wearer takes damage from pain Reduces the TP cost of ice spells",
+   "at": 14,
+   "df": 0,
+   "mag": 12,
+   "ability": "Trance",
+   "who": [
+    4
+   ]
+  },
+  {
+   "id": 14,
+   "name": "BounceBlade",
+   "desc": "A pink saber with a rubber blade. Weak, but increases defence.",
+   "at": 2,
+   "df": 1,
+   "mag": 0,
+   "ability": "Defense",
+   "who": [
+    1
+   ]
+  },
+  {
+   "id": 15,
+   "name": "CheerScarf",
+   "desc": "A scarf with colorful you-can-do-it imagery. Gains more TP from criticals.",
+   "at": 1,
+   "df": 0,
+   "mag": 2,
+   "ability": "Smiley",
+   "who": [
+    3
+   ]
+  },
+  {
+   "id": 16,
+   "name": "MechaSaber",
+   "desc": "The blade extends when you press the hilt. CHA-CHK!",
+   "at": 4,
+   "df": 0,
+   "mag": 0,
+   "ability": "Annoying",
+   "who": [
+    1
+   ]
+  },
+  {
+   "id": 17,
+   "name": "AutoAxe",
+   "desc": "Make sure to charge it by plugging it into the wall.",
+   "at": 4,
+   "df": 0,
+   "mag": 0,
+   "ability": "BadIdea",
+   "who": [
+    2
+   ]
+  },
+  {
+   "id": 18,
+   "name": "FiberScarf",
+   "desc": "A scarf made of soft microfiber. Balances attack and magic.",
+   "at": 2,
+   "df": 0,
+   "mag": 2,
+   "ability": "",
+   "who": [
+    3
+   ]
+  },
+  {
+   "id": 19,
+   "name": "Ragger2",
+   "desc": "A sharp and scratchy scarf. Worse healing, better attack.",
+   "at": 5,
+   "df": 0,
+   "mag": -1,
+   "ability": "Prickly",
+   "who": [
+    3
+   ]
+  },
+  {
+   "id": 20,
+   "name": "BrokenSwd",
+   "desc": "A rejected sword cut into 2 pieces. Not even you can equip this...",
+   "at": 0,
+   "df": 0,
+   "mag": 0,
+   "ability": "Failure",
+   "who": []
+  },
+  {
+   "id": 21,
+   "name": "PuppetScarf",
+   "desc": "A scarf made of strange strings. For those that abandon healing.",
+   "at": 10,
+   "df": 0,
+   "mag": -6,
+   "ability": "",
+   "who": [
+    3
+   ]
+  },
+  {
+   "id": 22,
+   "name": "FreezeRing",
+   "desc": "A ring with a snowglobe on it. ... is that someone inside?",
+   "at": 4,
+   "df": 0,
+   "mag": 4,
+   "ability": "",
+   "who": [
+    4
+   ]
+  },
+  {
+   "id": 23,
+   "name": "Saber10",
+   "desc": "A saber made of 10 cactus needles. Fortunately, can deal more than 10 damage.",
+   "at": 6,
+   "df": 0,
+   "mag": 0,
+   "ability": "",
+   "who": [
+    1
+   ]
+  },
+  {
+   "id": 24,
+   "name": "ToxicAxe",
+   "desc": "An axe used to clear wastelands in a fetid swamp. Not poison, but gross.",
+   "at": 6,
+   "df": 0,
+   "mag": 0,
+   "ability": "",
+   "who": [
+    2
+   ]
+  },
+  {
+   "id": 25,
+   "name": "FlexScarf",
+   "desc": "A scarf that is warm and fuzzy, but with a metal core that lets it keep its shape.",
+   "at": 4,
+   "df": 0,
+   "mag": 1,
+   "ability": "",
+   "who": [
+    3
+   ]
+  },
+  {
+   "id": 26,
+   "name": "BlackShard",
+   "desc": "A dagger-like shard of the Black Knife. Strikes the weakness of dark-element enemies.",
+   "at": 16,
+   "df": 0,
+   "mag": 0,
+   "ability": "SlayDark",
+   "who": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": 50,
+   "name": "JingleBlade",
+   "desc": "A lance-like sword with red-and-white stripes. Perfect for jousting.",
+   "at": 7,
+   "df": 1,
+   "mag": 0,
+   "ability": "Festive",
+   "who": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": 51,
+   "name": "ScarfMark",
+   "desc": "A thin scarf with a deep sheen. Holy writing has been pressed into it, imbuing it with magic.",
+   "at": 4,
+   "df": 1,
+   "mag": 1,
+   "ability": "",
+   "who": [
+    3
+   ]
+  },
+  {
+   "id": 52,
+   "name": "JusticeAxe",
+   "desc": "It has no special powers. However, in order to attain this item, you became much stronger!",
+   "at": 12,
+   "df": 0,
+   "mag": 0,
+   "ability": "???",
+   "who": [
+    2
+   ]
+  },
+  {
+   "id": 53,
+   "name": "Winglade",
+   "desc": "A majestic sword with a white feathered hilt. Slightly increases money won.",
+   "at": 8,
+   "df": 0,
+   "mag": 0,
+   "ability": "$ +5%",
+   "who": [
+    1
+   ]
+  },
+  {
+   "id": 54,
+   "name": "AbsorbAx",
+   "desc": "A long, curved axe with an indent. Scoop up HP when you attack.",
+   "at": 8,
+   "df": 0,
+   "mag": 0,
+   "ability": "Vampire",
+   "who": [
+    2
+   ]
+  }
+ ],
+ "armors": [
+  {
+   "id": 1,
+   "name": "Amber Card",
+   "desc": "A thin square charm that sticks to you, increasing defense.",
+   "at": 0,
+   "df": 1,
+   "mag": 0,
+   "ability": "",
+   "who": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Dice Brace",
+   "desc": "A bracelet made out of various symbol-inscribed cubes.",
+   "at": 0,
+   "df": 2,
+   "mag": 0,
+   "ability": "",
+   "who": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Pink Ribbon",
+   "desc": "A cute hair ribbon that increases the range bullets increase tension.",
+   "at": 0,
+   "df": 1,
+   "mag": 0,
+   "ability": "GrazeArea",
+   "who": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 4,
+   "name": "White Ribbon",
+   "desc": "A crinkly hair ribbon that slightly increases your defense.",
+   "at": 0,
+   "df": 2,
+   "mag": 0,
+   "ability": "Cuteness",
+   "who": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": 5,
+   "name": "IronShackle",
+   "desc": "Shackle that ironically increases your attack and defense.",
+   "at": 1,
+   "df": 2,
+   "mag": 0,
+   "ability": "",
+   "who": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": 6,
+   "name": "MouseToken",
+   "desc": "A golden coin with a once-powerful mousewizard engraved on it.",
+   "at": 0,
+   "df": 0,
+   "mag": 2,
+   "ability": "",
+   "who": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Jevilstail",
+   "desc": "A J-shaped tail that gives you devilenergy.",
+   "at": 2,
+   "df": 2,
+   "mag": 2,
+   "ability": "",
+   "who": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Silver Card",
+   "desc": "A square charm that increases dropped money by 5%",
+   "at": 0,
+   "df": 2,
+   "mag": 0,
+   "ability": "$ +5%",
+   "who": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": 9,
+   "name": "TwinRibbon",
+   "desc": "Two ribbons. You'll have to put your hair into pigtails.",
+   "at": 0,
+   "df": 3,
+   "mag": 0,
+   "ability": "GrazeArea",
+   "who": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 10,
+   "name": "GlowWrist",
+   "desc": "A tough bracelet made of green wires, and studded with sharp glowing lights.",
+   "at": 0,
+   "df": 2,
+   "mag": 0,
+   "ability": "",
+   "who": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 11,
+   "name": "ChainMail",
+   "desc": "Chain-armor. Send it to 10 others or it'll lose its defensive rating",
+   "at": 0,
+   "df": 3,
+   "mag": 0,
+   "ability": "",
+   "who": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 12,
+   "name": "B.ShotBowtie",
+   "desc": "A handsome bowtie. Looks like the brand name has been cut off.",
+   "at": 0,
+   "df": 2,
+   "mag": 1,
+   "ability": "",
+   "who": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 13,
+   "name": "SpikeBand",
+   "desc": "A black wristband covered in spikes. Has the tendency to get stuck to itself.",
+   "at": 2,
+   "df": 1,
+   "mag": 0,
+   "ability": "",
+   "who": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Silver Watch",
+   "desc": "Grazing bullets affects the turn length by 10% more",
+   "at": 0,
+   "df": 2,
+   "mag": 0,
+   "ability": "GrazeTime",
+   "who": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 15,
+   "name": "TensionBow",
+   "desc": "Gain 10% more tension from grazing bullets",
+   "at": 0,
+   "df": 2,
+   "mag": 0,
+   "ability": "TPGain",
+   "who": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 16,
+   "name": "Mannequin",
+   "desc": "It's a mannequin with the clothes permanently attached. Useless",
+   "at": 0,
+   "df": 0,
+   "mag": 0,
+   "ability": "???",
+   "who": [
+    1
+   ]
+  },
+  {
+   "id": 17,
+   "name": "DarkGoldBand",
+   "desc": "A black metal with a golden shine.",
+   "at": 0,
+   "df": 0,
+   "mag": 0,
+   "ability": "",
+   "who": [
+    1
+   ]
+  },
+  {
+   "id": 18,
+   "name": "SkyMantle",
+   "desc": "A cape that shimmers fluorescently. Protects against Elec and Holy attacks.",
+   "at": 0,
+   "df": 1,
+   "mag": 0,
+   "ability": "Elec/Holy",
+   "who": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 19,
+   "name": "SpikeShackle",
+   "desc": "",
+   "at": 3,
+   "df": 1,
+   "mag": 0,
+   "ability": "Attack",
+   "who": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 20,
+   "name": "FrayedBowtie",
+   "desc": "An old bowtie. It seems to have lost much of its defensive value.",
+   "at": 1,
+   "df": 1,
+   "mag": 1,
+   "ability": "",
+   "who": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 21,
+   "name": "Dealmaker",
+   "desc": "Fashionable pink and yellow glasses. Greatly increase $ gained, and...?",
+   "at": 0,
+   "df": 5,
+   "mag": 5,
+   "ability": "$ +30%",
+   "who": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": 22,
+   "name": "RoyalPin",
+   "desc": "A brooch engraved with Queen's face. Careful of the sharp part.",
+   "at": 0,
+   "df": 3,
+   "mag": 1,
+   "ability": "",
+   "who": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 23,
+   "name": "ShadowMantle",
+   "desc": "Shadows slip off like water. Greatly protects against Dark and Star attacks.",
+   "at": 0,
+   "df": 0,
+   "mag": 0,
+   "ability": "Dark/Star",
+   "who": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": 24,
+   "name": "LodeStone",
+   "desc": "",
+   "at": 0,
+   "df": 2,
+   "mag": 0,
+   "ability": "TPGain",
+   "who": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 25,
+   "name": "GingerGuard",
+   "desc": "A steel bangle tempered by extreme flame. Its shape is humanoid in nature.",
+   "at": 0,
+   "df": 3,
+   "mag": 0,
+   "ability": "",
+   "who": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 26,
+   "name": "BlueRibbon",
+   "desc": "A blue cheer bow. When the user uses a healing move, it recovers slightly more HP.",
+   "at": 0,
+   "df": 1,
+   "mag": 1,
+   "ability": "Heal+",
+   "who": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 27,
+   "name": "TennaTie",
+   "desc": "A giant, heavy-duty, bullet-proof tie. How to even wear it...?",
+   "at": 0,
+   "df": 5,
+   "mag": -2,
+   "ability": "",
+   "who": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 50,
+   "name": "Waferguard",
+   "desc": "Although it looks brittle, it contains a magical energy that blunts damage on impact. +4DF",
+   "at": 0,
+   "df": 4,
+   "mag": 0,
+   "ability": "",
+   "who": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 51,
+   "name": "MysticBand",
+   "desc": "A silver armlet stained with amber. Increases magic only. MAG +4",
+   "at": 0,
+   "df": 0,
+   "mag": 4,
+   "ability": "",
+   "who": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 52,
+   "name": "PowerBand",
+   "desc": "A silver armlet stained with red essence. Increases strength only. ATK +4",
+   "at": 4,
+   "df": 0,
+   "mag": 0,
+   "ability": "",
+   "who": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 53,
+   "name": "PrincessRBN",
+   "desc": "Elegant lace ribbon with gloves, delicate enough to see through. +4 DEF +2 ATK",
+   "at": 2,
+   "df": 4,
+   "mag": 0,
+   "ability": "Elegance",
+   "who": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "id": 54,
+   "name": "GoldWidow",
+   "desc": "A spider made of gold. It gathers coins into it, reducing $ gained.",
+   "at": 1,
+   "df": 5,
+   "mag": 1,
+   "ability": "$ -10%",
+   "who": [
+    1,
+    2,
+    3
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": 1,
+   "name": "Darker Candy",
+   "desc": "Heals 120HP",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 2,
+   "name": "ReviveMint",
+   "desc": "Heal Downed Ally",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 3,
+   "name": "Glowshard",
+   "desc": "Sell at shops",
+   "usable": false,
+   "target": 0
+  },
+  {
+   "id": 4,
+   "name": "Manual",
+   "desc": "Read out of battle",
+   "usable": false,
+   "target": 2
+  },
+  {
+   "id": 5,
+   "name": "BrokenCake",
+   "desc": "Heals 20HP",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 6,
+   "name": "Top Cake",
+   "desc": "Heals team 160HP",
+   "usable": true,
+   "target": 2
+  },
+  {
+   "id": 7,
+   "name": "Spincake",
+   "desc": "Heals team ~1HP",
+   "usable": true,
+   "target": 2
+  },
+  {
+   "id": 8,
+   "name": "Darkburger",
+   "desc": "Heals 70HP",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 9,
+   "name": "LancerCookie",
+   "desc": "Heals 50HP",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 10,
+   "name": "GigaSalad",
+   "desc": "Heals 4HP",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 11,
+   "name": "ClubsSandwich",
+   "desc": "Heals team 70HP",
+   "usable": true,
+   "target": 2
+  },
+  {
+   "id": 12,
+   "name": "HeartsDonut",
+   "desc": "Healing varies",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 13,
+   "name": "ChocDiamond",
+   "desc": "Healing varies",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 14,
+   "name": "Favwich",
+   "desc": "Heals ALL HP",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 15,
+   "name": "RouxlsRoux",
+   "desc": "Heals 50 HP",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 16,
+   "name": "CD Bagel",
+   "desc": "Heals 80 HP",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 17,
+   "name": "Mannequin",
+   "desc": "Useless",
+   "usable": false,
+   "target": 0
+  },
+  {
+   "id": 18,
+   "name": "Kris Tea",
+   "desc": "Healing varies",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 19,
+   "name": "Noelle Tea",
+   "desc": "Healing varies",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 20,
+   "name": "Ralsei Tea",
+   "desc": "Healing varies",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 21,
+   "name": "Susie Tea",
+   "desc": "Healing varies",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 22,
+   "name": "DD-Burger",
+   "desc": "Heals 60HP 2x",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 23,
+   "name": "LightCandy",
+   "desc": "Heals 120HP",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 24,
+   "name": "ButJuice",
+   "desc": "Heals 100HP",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 25,
+   "name": "SpagettiCode",
+   "desc": "Heals team 30HP",
+   "usable": true,
+   "target": 2
+  },
+  {
+   "id": 26,
+   "name": "JavaCookie",
+   "desc": "Healing varies",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 27,
+   "name": "TensionBit",
+   "desc": "Raises TP 32%",
+   "usable": true,
+   "target": 2
+  },
+  {
+   "id": 28,
+   "name": "TensionGem",
+   "desc": "Raises TP 50%",
+   "usable": true,
+   "target": 2
+  },
+  {
+   "id": 29,
+   "name": "TensionMax",
+   "desc": "Raises TP Max",
+   "usable": true,
+   "target": 2
+  },
+  {
+   "id": 30,
+   "name": "ReviveDust",
+   "desc": "Revives team 25%",
+   "usable": true,
+   "target": 2
+  },
+  {
+   "id": 31,
+   "name": "ReviveBrite",
+   "desc": "Revives team 100%",
+   "usable": true,
+   "target": 2
+  },
+  {
+   "id": 32,
+   "name": "S.POISON",
+   "desc": "Hurts party member",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 33,
+   "name": "DogDollar",
+   "desc": "Not so useful",
+   "usable": false,
+   "target": 0
+  },
+  {
+   "id": 34,
+   "name": "TVDinner",
+   "desc": "Heals 100HP",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 35,
+   "name": "Pipis",
+   "desc": "Does nothing",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 36,
+   "name": "FlatSoda",
+   "desc": "Heals 20HP",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 37,
+   "name": "TVSlop",
+   "desc": "Heals 80HP",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 38,
+   "name": "ExecBuffet",
+   "desc": "Heals team 100HP",
+   "usable": true,
+   "target": 2
+  },
+  {
+   "id": 39,
+   "name": "DeluxeDinner",
+   "desc": "Heals 140HP",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 60,
+   "name": "AncientSweet",
+   "desc": "Kris only +400",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 61,
+   "name": "Rhapsotea",
+   "desc": "Heals 115HP",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 62,
+   "name": "Scarlixir",
+   "desc": "Heals 160HP",
+   "usable": true,
+   "target": 1
+  },
+  {
+   "id": 63,
+   "name": "BitterTear",
+   "desc": "Heals All HP",
+   "usable": true,
+   "target": 1
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "bundle": "ch5",
+ "dataPath": "data.win",
+ "files": [
+  {
+   "path": "AUDIO_INTRONOISE.ogg",
+   "size": 259154,
+   "hash": "f2d74872892dc877"
+  },
+  {
+   "path": "audiogroup1.dat",
+   "size": 7025372,
+   "hash": "5cfcf8734e10d1df",
+   "gzip": true,
+   "parts": [
+    {
+     "url": "/teste/game/ch5-packed/audiogroup1.dat.5cfcf8734e10d1df.0.gz.bin",
+     "size": 4565598
+    }
+   ]
+  },
+  {
+   "path": "data.win",
+   "size": 165459324,
+   "hash": "010727b0b1dac88f",
+   "gzip": true,
+   "parts": [
+    {
+     "url": "/teste/game/ch5-packed/data.win.010727b0b1dac88f.0.gz.bin",
+     "size": 20971520
+    },
+    {
+     "url": "/teste/game/ch5-packed/data.win.010727b0b1dac88f.1.gz.bin",
+     "size": 20971520
+    },
+    {
+     "url": "/teste/game/ch5-packed/data.win.010727b0b1dac88f.2.gz.bin",
+     "size": 20971520
+    },
+    {
+     "url": "/teste/game/ch5-packed/data.win.010727b0b1dac88f.3.gz.bin",
+     "size": 20971520
+    },
+    {
+     "url": "/teste/game/ch5-packed/data.win.010727b0b1dac88f.4.gz.bin",
+     "size": 20971520
+    },
+    {
+     "url": "/teste/game/ch5-packed/data.win.010727b0b1dac88f.5.gz.bin",
+     "size": 10281152
+    }
+   ]
+  },
+  {
+   "path": "mus/AUDIO_DARKNESS.ogg",
+   "size": 709036,
+   "hash": "3dee16ad5a48f27f"
+  },
+  {
+   "path": "mus/AUDIO_DEFEAT.ogg",
+   "size": 361145,
+   "hash": "461dbaad879813d3"
+  },
+  {
+   "path": "mus/Flowerman_Arrangement.ogg",
+   "size": 4664906,
+   "hash": "8ab4f015a927958c"
+  },
+  {
+   "path": "mus/battle.ogg",
+   "size": 1835051,
+   "hash": "46e6b8c58478fe39"
+  },
+  {
+   "path": "mus/berdly_audience.ogg",
+   "size": 20501,
+   "hash": "a143c28407a0969c"
+  },
+  {
+   "path": "mus/blue_flower.ogg",
+   "size": 2131749,
+   "hash": "03af13ea6f1601eb"
+  },
+  {
+   "path": "mus/boxing_boss.ogg",
+   "size": 1447802,
+   "hash": "217db81a2ca653c8"
+  },
+  {
+   "path": "mus/cliff.ogg",
+   "size": 4262926,
+   "hash": "07a416cc517d9883"
+  },
+  {
+   "path": "mus/flower_castle.ogg",
+   "size": 6561923,
+   "hash": "d57ab7d3864e1aa6"
+  },
+  {
+   "path": "mus/gameover_short.ogg",
+   "size": 97567,
+   "hash": "e0aa6396f272b8b9"
+  },
+  {
+   "path": "mus/inappropriate_recycling.ogg",
+   "size": 2723536,
+   "hash": "edd0c6a9983e3477"
+  },
+  {
+   "path": "mus/meeting_flower.ogg",
+   "size": 459520,
+   "hash": "beb88f967c8d4934"
+  },
+  {
+   "path": "mus/miniboss_new_section_idea_wip.ogg",
+   "size": 1132888,
+   "hash": "40df8cef0d413e9e"
+  },
+  {
+   "path": "mus/mus_date_fight.ogg",
+   "size": 389822,
+   "hash": "11c62c8441e0afb4"
+  },
+  {
+   "path": "mus/mus_date_tense.ogg",
+   "size": 294740,
+   "hash": "74eeeb2eafee023a"
+  },
+  {
+   "path": "mus/piano_ambience.ogg",
+   "size": 2811718,
+   "hash": "bf22c9401acb2bf9"
+  },
+  {
+   "path": "mus/pink.ogg",
+   "size": 4486049,
+   "hash": "3ec929fa4166a12c"
+  },
+  {
+   "path": "mus/pink_theme.ogg",
+   "size": 1202478,
+   "hash": "011dd3e016097ee2"
+  },
+  {
+   "path": "mus/pink_theme_mad.ogg",
+   "size": 470203,
+   "hash": "f0611e0e6cbc126a"
+  },
+  {
+   "path": "mus/rakuichi_buster_wip.ogg",
+   "size": 1468254,
+   "hash": "6a6d55a8dca9231d"
+  },
+  {
+   "path": "mus/rudebuster_boss.ogg",
+   "size": 1473727,
+   "hash": "8e8b5aa3ea48f27e"
+  },
+  {
+   "path": "mus/tvromance.ogg",
+   "size": 144631,
+   "hash": "e472186d5cde8334"
+  },
+  {
+   "path": "mus/wind_highplace.ogg",
+   "size": 116241,
+   "hash": "0b078a0a07c5b917"
+  },
+  {
+   "path": "snd_bigcar_yelp.ogg",
+   "size": 7778,
+   "hash": "c1137e9a27773436"
+  },
+  {
+   "path": "snd_churchbell.ogg",
+   "size": 145287,
+   "hash": "962b1cad5a63521f"
+  },
+  {
+   "path": "snd_closet_fall.ogg",
+   "size": 119120,
+   "hash": "82370dcf1c686420"
+  },
+  {
+   "path": "snd_closet_impact.ogg",
+   "size": 80298,
+   "hash": "3fd1b13fdbd11ce0"
+  },
+  {
+   "path": "snd_dtrans_drone.ogg",
+   "size": 192776,
+   "hash": "b9bc54a8fde24d4e"
+  },
+  {
+   "path": "snd_dtrans_flip.ogg",
+   "size": 38277,
+   "hash": "899d4ec459cbd881"
+  },
+  {
+   "path": "snd_dtrans_heavypassing.ogg",
+   "size": 27935,
+   "hash": "1de68642e473b4af"
+  },
+  {
+   "path": "snd_dtrans_lw.ogg",
+   "size": 82329,
+   "hash": "1fe870ae818d1ae0"
+  },
+  {
+   "path": "snd_dtrans_square.ogg",
+   "size": 27509,
+   "hash": "7733d4a6efcd3cf1"
+  },
+  {
+   "path": "snd_dtrans_twinkle.ogg",
+   "size": 53497,
+   "hash": "f27d99c86a94ce4f"
+  },
+  {
+   "path": "snd_fountain_make.ogg",
+   "size": 86934,
+   "hash": "301f7b2a89b0760b"
+  },
+  {
+   "path": "snd_fountain_target.ogg",
+   "size": 4619,
+   "hash": "ef716c42c972e556"
+  },
+  {
+   "path": "snd_ghostappear.ogg",
+   "size": 18349,
+   "hash": "2144a5a89c1ea689"
+  },
+  {
+   "path": "snd_great_shine.ogg",
+   "size": 20854,
+   "hash": "3cb0bd2782d3d6b3"
+  },
+  {
+   "path": "snd_him_quick.ogg",
+   "size": 35156,
+   "hash": "b1d07da3ea3f5e49"
+  },
+  {
+   "path": "snd_hitcar.ogg",
+   "size": 10331,
+   "hash": "511e25f67fdb912b"
+  },
+  {
+   "path": "snd_hitcar_little.ogg",
+   "size": 8540,
+   "hash": "3263db8f9858261f"
+  },
+  {
+   "path": "snd_icespell.ogg",
+   "size": 35258,
+   "hash": "fc9e741277c0ff97"
+  },
+  {
+   "path": "snd_paper_rumble.ogg",
+   "size": 31366,
+   "hash": "547462ef3ea62cfa"
+  },
+  {
+   "path": "snd_paper_surf.ogg",
+   "size": 31533,
+   "hash": "8066b21e59328e62"
+  },
+  {
+   "path": "snd_revival.ogg",
+   "size": 45846,
+   "hash": "ce02b42c1c6140f6"
+  },
+  {
+   "path": "snd_rurus_appear.ogg",
+   "size": 61668,
+   "hash": "677580359b80e2b3"
+  },
+  {
+   "path": "snd_smallcar_yelp.ogg",
+   "size": 6008,
+   "hash": "9e4378d717313dc1"
+  },
+  {
+   "path": "snd_snowgrave.ogg",
+   "size": 44747,
+   "hash": "a7b0240b88cbfdb1"
+  },
+  {
+   "path": "snd_spell_pacify.ogg",
+   "size": 18420,
+   "hash": "86cf0009fe669557"
+  },
+  {
+   "path": "snd_usefountain.ogg",
+   "size": 112368,
+   "hash": "e49ecf54f9536813"
+  }
+ ]
+}
