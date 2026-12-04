@@ -1,0 +1,200 @@
+{
+ "bundle": "ch1",
+ "dataPath": "data.win",
+ "files": [
+  {
+   "path": "AUDIO_INTRONOISE.ogg",
+   "size": 259154,
+   "hash": "f2d74872892dc877"
+  },
+  {
+   "path": "audiogroup1.dat",
+   "size": 8648200,
+   "hash": "630a1f14f4d86fa0",
+   "gzip": true,
+   "parts": [
+    {
+     "url": "/game/ch1-packed/audiogroup1.dat.630a1f14f4d86fa0.0.gz.bin",
+     "size": 5342833
+    }
+   ]
+  },
+  {
+   "path": "data.win",
+   "size": 13102060,
+   "hash": "35a9c875ffcf240e",
+   "gzip": true,
+   "parts": [
+    {
+     "url": "/game/ch1-packed/data.win.35a9c875ffcf240e.0.gz.bin",
+     "size": 7670652
+    }
+   ]
+  },
+  {
+   "path": "lang/lang_en.json",
+   "size": 542800,
+   "hash": "10d4ed9d5d875bb8"
+  },
+  {
+   "path": "mus/AUDIO_DARKNESS.ogg",
+   "size": 709036,
+   "hash": "3dee16ad5a48f27f"
+  },
+  {
+   "path": "mus/AUDIO_DEFEAT.ogg",
+   "size": 361145,
+   "hash": "461dbaad879813d3"
+  },
+  {
+   "path": "mus/AUDIO_DRONE.ogg",
+   "size": 186541,
+   "hash": "10c9275b962402fa"
+  },
+  {
+   "path": "mus/GALLERY.ogg",
+   "size": 418561,
+   "hash": "87510abe4410f1ff"
+  },
+  {
+   "path": "mus/basement.ogg",
+   "size": 642627,
+   "hash": "c8e6b7649d226335"
+  },
+  {
+   "path": "mus/battle.ogg",
+   "size": 1835051,
+   "hash": "46e6b8c58478fe39"
+  },
+  {
+   "path": "mus/bird.ogg",
+   "size": 160948,
+   "hash": "e961da5542f8231f"
+  },
+  {
+   "path": "mus/card_castle.ogg",
+   "size": 625137,
+   "hash": "72e25885b099e983"
+  },
+  {
+   "path": "mus/castletown_empty.ogg",
+   "size": 1020494,
+   "hash": "d4858a194585dc99"
+  },
+  {
+   "path": "mus/checkers.ogg",
+   "size": 1496742,
+   "hash": "74675f73e70cbae3"
+  },
+  {
+   "path": "mus/creepylandscape.ogg",
+   "size": 856835,
+   "hash": "6359e37fa2248f3e"
+  },
+  {
+   "path": "mus/fanfare.ogg",
+   "size": 317705,
+   "hash": "1750290b4af844d6"
+  },
+  {
+   "path": "mus/forest.ogg",
+   "size": 1818757,
+   "hash": "8462b85c1f3adbba"
+  },
+  {
+   "path": "mus/friendship.ogg",
+   "size": 1614731,
+   "hash": "dad1adb72501a299"
+  },
+  {
+   "path": "mus/joker.ogg",
+   "size": 2457357,
+   "hash": "269a72f2f6ee36c9"
+  },
+  {
+   "path": "mus/kingboss.ogg",
+   "size": 2880251,
+   "hash": "408c846de36e2490"
+  },
+  {
+   "path": "mus/lancer.ogg",
+   "size": 1155941,
+   "hash": "f77157e8e5e3b43f"
+  },
+  {
+   "path": "mus/lancerfight.ogg",
+   "size": 508153,
+   "hash": "82c3f1220a1d63cc"
+  },
+  {
+   "path": "mus/prejoker.ogg",
+   "size": 1252422,
+   "hash": "7aa4aad592422906"
+  },
+  {
+   "path": "mus/quiet_autumn.ogg",
+   "size": 709969,
+   "hash": "6563f7c6e12d4cda"
+  },
+  {
+   "path": "mus/ruruskaado.ogg",
+   "size": 470380,
+   "hash": "21b87f2845c92a05"
+  },
+  {
+   "path": "mus/tense.ogg",
+   "size": 489573,
+   "hash": "cb1bfdc56fcda0ce"
+  },
+  {
+   "path": "mus/vs_susie.ogg",
+   "size": 1643248,
+   "hash": "29b4dda19a5446fd"
+  },
+  {
+   "path": "mus/wind.ogg",
+   "size": 141946,
+   "hash": "4582e504b47eb5b4"
+  },
+  {
+   "path": "snd_closet_fall.ogg",
+   "size": 119120,
+   "hash": "82370dcf1c686420"
+  },
+  {
+   "path": "snd_closet_impact.ogg",
+   "size": 80298,
+   "hash": "3fd1b13fdbd11ce0"
+  },
+  {
+   "path": "snd_great_shine.ogg",
+   "size": 19635,
+   "hash": "b4b988482ea5d365"
+  },
+  {
+   "path": "snd_paper_rumble.ogg",
+   "size": 31366,
+   "hash": "547462ef3ea62cfa"
+  },
+  {
+   "path": "snd_paper_surf.ogg",
+   "size": 31533,
+   "hash": "8066b21e59328e62"
+  },
+  {
+   "path": "snd_revival.ogg",
+   "size": 41340,
+   "hash": "5417b6bd27d0645e"
+  },
+  {
+   "path": "snd_rurus_appear.ogg",
+   "size": 61668,
+   "hash": "677580359b80e2b3"
+  },
+  {
+   "path": "snd_usefountain.ogg",
+   "size": 101998,
+   "hash": "d89a8ab773fab58f"
+  }
+ ]
+}
