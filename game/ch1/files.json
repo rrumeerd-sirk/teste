@@ -14,7 +14,7 @@
    "gzip": true,
    "parts": [
     {
-     "url": "/game/ch1-packed/audiogroup1.dat.630a1f14f4d86fa0.0.gz.bin",
+     "url": "/teste/game/ch1-packed/audiogroup1.dat.630a1f14f4d86fa0.0.gz.bin",
      "size": 5342833
     }
    ]
@@ -26,7 +26,7 @@
    "gzip": true,
    "parts": [
     {
-     "url": "/game/ch1-packed/data.win.35a9c875ffcf240e.0.gz.bin",
+     "url": "/teste/game/ch1-packed/data.win.35a9c875ffcf240e.0.gz.bin",
      "size": 7670652
     }
    ]
